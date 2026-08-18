@@ -4,186 +4,214 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout</title>
+    <link rel="stylesheet" href="checkout.css">
 </head>
 <body>
-    <header class="header">
-        <nav>
-            <a href="../../index.html"> 
-                <img src="" alt="logo" class=""/>
-            </a>
-            
-            <a href="../menu/index.html">Menu</a>
+    <header class="site-header">
+        <nav class="main-nav">
 
-            <a href="../menu/index.html"> 
-                <img src="" alt="Cart-icon" class=""/>
+            <a href="index.html">
+                <img
+                    src="assets/icons/main-icon.png"
+                    alt="Chili's Home"
+                    class="chilis-logo"
+                >
             </a>
 
-            <a href="../menu/index.html">back to menu</a>
+            <div class="nav-links">
+                <button class="theme-btn" onclick="switchTheme()">
+                    Dark Mode
+                </button>
+
+                <a href="">Home</a>
+                <a href="pages/checkout/index.html">Checkout</a>
+
+                <button class="cart-btn" id="cartBtn" type="button">
+                    Back to Menu
+                </button>
+            </div>
+
         </nav>
     </header>
 
-    <section class="order-details">
-        <h1>Order Details</h1>
-        <div class="location" id="location">
-
-        </div>
-        <div class="est-time" id="est-time">
-            <p>Estimated pickup time</p>
-            <h3 class="pick-up-time" id="pickUpTime"></h3>
-            <p class="date" id="date"></p>
-        </div>
-
-    </section>
-
-    <section class="contact-info">
-        <h2>Contact info</h2>
-        <form>
-            <label for="fname">First name:</label><br>
-            <input type="text" id="fname" name="fname"><br>
-
-            <label for="lname">Last name:</label><br>
-            <input type="text" id="lname" name="lname"><br>
-
-            <label for="phoneNumber">Number:</label><br>
-            <input type="number" name="phoneNumber" id="phoneNumber"><br>
-
-            <label for="Email">Email:</label><br>
-            <input type="text" name="Email" id="Email">
-        </form>
-    </section>
-
-    <section class="tips">
-        <div>
-            <p>Leave a tip for the team</p>
-            <div>
-                <p>Not Now</p>
+    <main>
+        <section class="order-details">
+            <div class="left-column">
+                <div class="option">
+                    <h1>Order Details</h1>
+                    <button class="edit-btn" id="editBtn" type="button">
+                        Edit
+                    </button>
+                </div>
+                <div id="details">
+                    <div>
+                        <li>dftyghj</li>
+                        <li>fguhi</li>
+                        <li>dfyguihojkhiugyf</li>
+                        <li>dfugikhjxew</li>
+                    </div>
+                </div>
             </div>
-            <div>
-                <p>18%</p>
-                <h2 id="firstTip"></h2>
+
+            <div class="right-column">
+                <div id="timer">
+                    <div>23456789</div>
+                </div>
             </div>
-            <div>
-                <p>20%</p>
-                <h2 id="SecondTip"></h2>
-            </div>
-            <div>
-                <p>22%</p>
-                <h2 id="thirdTip"></h2>
-            </div>
-            <h3 id="customTip">Custom Amount</h3>
-        </div>
-    </section>
-
-    <section>
-        <h2>Order summary</h2>
-
-        <h3 id="NumOfItems"></h3>
-        <h3>subtotal</h3>
-        <h3 id="subTotal"></h3>
-        <h3>Tax</h3>
-        <h3 id="tax"></h3>
-        <hr>
-        <h3>total</h3>
-        <h3 id="totalCost"></h3>
-        <button id="placeOrder">place order</button>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        
-        <section class="footer-app">
-            <h2>Download Our App for Rewards</h2>
-
-            <a
-                href="https://apps.apple.com/us/app/chilis/id464383246"
-                target="_blank"
-            >
-                <img
-                    src="assets/icons/app-store-download.webp"
-                    alt="Download Chili's on the App Store"
-                >
-            </a>
-
-            <a
-                href="https://play.google.com/store/apps/details?id=com.brinker.chilis&pli=1"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <img
-                    src="assets/icons/android-download.png"
-                    alt="Download Chili's on Google Play"
-                >
-            </a>
         </section>
 
- 
-        <section class="social">
-            <a href="" target="_blank">
-                <img src="" alt="Facebook">
-            </a>
-            <a href="" target="_blank">
-                <img src="" alt="Instagram">
-            </a>
-            <a href="" target="_blank">
-                <img src="" alt="X">
-            </a>
-            <a href="" target="_blank">
-                <img src="" alt="Tiktok">
-            </a>
+        <section class="contact-info">
+            <h1>Contact Info</h1>
+            <form>
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" value="Type here">
+
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" value="Type here">
+
+                <label for="number">Number:</label>
+                <input type="text" id="number" name="number" value="Type here">
+
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" value="Type here">
+            </form>
         </section>
 
-       
-        <nav class="footer-links">
-            <a href="https://www.chilisjobs.com/our-story/" target="_blank" rel="noopener noreferrer">
-                Our Story
-            </a>
+        <section class="order-summary">
+            <div class="summary">
+                <h1>Order Summary</h1>
+                <div>
+                    <div>#items
+                        <div>4</div>
+                    </div>
 
-            <a href="https://www.chilis.com/who-we-are" target="_blank" rel="noopener noreferrer">
-                Who We Are
-            </a>
+                    <div>subtotal
+                        <div>$45.00</div>
+                    </div>
+                    <div>tax
+                        <div>$5.00</div>
+                    </div>
+                    <div>Total
+                        <div>$50.00</div>
+                    </div>
+                </div>
+                <button class="order-btn" id="orderBtn" type="button">
+                    Place Order
+                </button>
+            </div>
+        </section>
+    </main>
 
-            <a href="https://www.chilisjobs.com/" target="_blank" rel="noopener noreferrer">
-                Join Our Team
-            </a>
+       <!-- Footer -->
+<footer class="footer">
 
-            <a href="https://brinker.com/franchise" target="_blank" rel="noopener noreferrer">
-                Franchising
-            </a>
+    <!-- App -->
+    <section class="footer-app">
 
-            <a href="https://restaurant.nutritionix.com/chilis/landing?rel=%E2%80%9Cnofollow%E2%80%9D" target="_blank" rel="noopener noreferrer">
-                Nutrition Info
-            </a>
+        <h2>Download Our App for Rewards</h2>
 
-            <a href="https://chilis.qualtrics.com/jfe/form/SV_3VMPMsu61xSM5hk" target="_blank" rel="noopener noreferrer">
-                Site Feedback
-            </a>
+        <a
+            href="https://apps.apple.com/us/app/chilis/id464383246"
+            target="_blank"
+        >
+            <img
+                src="assets/icons/app-store-download.webp"
+                alt="Download Chili's on the App Store"
+            >
+        </a>
 
-            <a href="https://www.chilis.com/contact-us" target="_blank" rel="noopener noreferrer">
-                Get in Touch
-            </a>
-        </nav>
+        <a
+            href="https://play.google.com/store/apps/details?id=com.brinker.chilis&pli=1"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <img
+                src="assets/icons/android-download.png"
+                alt="Download Chili's on Google Play"
+            >
+        </a>
 
-        <nav class="footer-legal">
-            <a href="https://brinker.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">
-                Terms and Conditions
-            </a>
+    </section>
 
-            <a href="https://www.chilis.com/site-map" target="_blank" rel="noopener noreferrer">
-                Sitemap
-            </a>
 
-            <a href="https://www.chilis.com/web-accessibility" target="_blank" rel="noopener noreferrer">
-                Web Accessibility
-            </a>
+    <!-- Footer Links -->
+    <nav class="footer-links">
 
-            <a href="https://brinker.com/privacy" target="_blank" rel="noopener noreferrer">
-                Privacy Policy
-            </a>
+        <a href="https://www.chilisjobs.com/our-story/" target="_blank">
+            Our Story
+        </a>
 
-            <p>&copy; 2026 Brinker International. All Rights Reserved.</p>
-        </nav>
+        <a href="https://www.chilis.com/who-we-are" target="_blank">
+            Who We Are
+        </a>
 
-    </footer>
+        <a href="https://www.chilisjobs.com/" target="_blank">
+            Join Our Team
+        </a>
+
+        <a href="https://brinker.com/franchise" target="_blank">
+            Franchising
+        </a>
+
+        <a href="https://restaurant.nutritionix.com/chilis/landing" target="_blank">
+            Nutrition Info
+        </a>
+
+        <a href="https://chilis.qualtrics.com/jfe/form/SV_3VMPMsu61xSM5hk" target="_blank">
+            Site Feedback
+        </a>
+
+        <a href="https://www.chilis.com/contact-us" target="_blank">
+            Get in Touch
+        </a>
+
+    </nav>
+
+
+    <!-- Social -->
+    <section class="social">
+
+        <a href="https://www.facebook.com/Chilis/" target="_blank">
+            <img src="assets/icons/facebook-icon.png" alt="Facebook">
+        </a>
+
+        <a href="https://www.instagram.com/chilis/" target="_blank">
+            <img src="assets/icons/instagram-icon.png" alt="Instagram">
+        </a>
+
+        <a href="https://twitter.com/chilis/" target="_blank">
+            <img src="assets/icons/X-icon.jpg" alt="X">
+        </a>
+
+        <a href="https://www.tiktok.com/@chilisofficial" target="_blank">
+            <img src="assets/icons/tiktok-icon.png" alt="TikTok">
+        </a>
+
+    </section>
+
+
+    <!-- Legal -->
+    <nav class="footer-legal">
+
+        <a href="https://brinker.com/terms-and-conditions" target="_blank">
+            Terms and Conditions
+        </a>
+
+        <a href="https://www.chilis.com/site-map" target="_blank">
+            Sitemap
+        </a>
+
+        <a href="https://www.chilis.com/web-accessibility" target="_blank">
+            Web Accessibility
+        </a>
+
+        <a href="https://brinker.com/privacy" target="_blank">
+            Privacy Policy
+        </a>
+
+        <p>&copy; 2026 Brinker International. All Rights Reserved.</p>
+
+    </nav>
+
 </body>
 </html>

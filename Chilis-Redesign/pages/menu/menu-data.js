@@ -159,7 +159,7 @@ const menuItems = [
         MayContain:"Soy",
         cals:"300-450",
         kids:true,
-        pairsWith:[""]
+        pairsWith:["juice,coffee,tea"]
     },
     {
         id:"egg & choice of meat",
@@ -170,7 +170,7 @@ const menuItems = [
         contains:"egg, pork",
         cals:"250-400",
         kids:true,
-        pairsWith:[""]
+        pairsWith:["juice,coffee,tea"]
     },
     {
         id:"French Toast",
@@ -184,7 +184,7 @@ const menuItems = [
         contains:"wheat, eggs, milk",
         cals:"250-700",
         kids:true,
-        pairsWith:[""]
+        pairsWith:["milk, hot chocolate, coffee"]
     },
     {
         id:"milk",
@@ -234,7 +234,7 @@ const menuItems = [
         contains:"wheat. Chocolate sauce contains milk and soy",
         cals:"80-300",
         kids:true,
-        pairsWith:[""]
+        pairsWith:["milk, hot chocolate, coffee"]
     },
     {
         id:"burger",
@@ -548,10 +548,10 @@ const menuItems = [
         contains:"Brewed black tea, water, dragonfruit flavor/purée, and sugar if sweetened",
         MayContain:"Caffeine. No major food allergens. Cross-contact is possible from shared drink equipment",
         cals:"",
-        kids:,
+        kids:false,
         pairsWith:[""]
     },
-    {
+   /*  {
         id:"",
         type:"",
         name:"",
@@ -595,5 +595,5 @@ const menuItems = [
         cals:"",
         kids:,
         pairsWith:[""]
-    },
+    }, */
 ];
